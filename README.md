@@ -1,5 +1,13 @@
 # Google Search Console MCP Server
 
+> **Fork notice.** This is a trimmed, **read-only** fork of
+> [`ahonn/mcp-server-gsc`](https://github.com/ahonn/mcp-server-gsc). The
+> Cloudflare "remote" variant and the write-capable `submit_sitemap` tool have
+> been removed, and only the `webmasters.readonly` scope is wired. See
+> [`SETUP.md`](./SETUP.md) for how this build is installed and run — the `npx`
+> instructions below are from upstream and do **not** apply here. The rest of
+> this README may reference features removed in this fork.
+
 A Model Context Protocol (MCP) server providing comprehensive access to Google Search Console data with enhanced analytics capabilities.
 
 ## Features

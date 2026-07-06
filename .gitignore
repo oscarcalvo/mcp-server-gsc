@@ -4,6 +4,14 @@ dist/
 .env*
 credentials.json
 
+# Service-account / OAuth secrets — never commit (this is a public fork)
+service-account*.json
+*-sa.json
+ga-sa.json
+tokens.json
+client_secret*.json
+NOTES.local.md
+
 
 # Devenv
 .devenv*

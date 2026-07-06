@@ -5,7 +5,6 @@ type SearchanalyticsQueryRequest =
   webmasters_v3.Params$Resource$Searchanalytics$Query['requestBody'];
 type ListSitemapsRequest = webmasters_v3.Params$Resource$Sitemaps$List;
 type GetSitemapRequest = webmasters_v3.Params$Resource$Sitemaps$Get;
-type SubmitSitemapRequest = webmasters_v3.Params$Resource$Sitemaps$Submit;
 type IndexInspectRequest =
   searchconsole_v1.Params$Resource$Urlinspection$Index$Inspect['requestBody'];
 
@@ -223,18 +222,6 @@ export class SearchConsoleService {
       () => webmasters.sitemaps.get(requestBody),
       () =>
         webmasters.sitemaps.get({
-          ...requestBody,
-          siteUrl: this.normalizeUrl(requestBody.siteUrl!),
-        }),
-    );
-  }
-
-  async submitSitemap(requestBody: SubmitSitemapRequest) {
-    const webmasters = await this.getWebmasters();
-    return this.handlePermissionError(
-      () => webmasters.sitemaps.submit(requestBody),
-      () =>
-        webmasters.sitemaps.submit({
           ...requestBody,
           siteUrl: this.normalizeUrl(requestBody.siteUrl!),
         }),
